@@ -2,7 +2,7 @@
     font-family: Arial, sans-serif;
     text-align: center;
     /* 🌸💙 Gradient background */
-    background: linear-gradient(to right, #754b60, #67838f);
+    background: linear-gradient(to right, #2c3e50, #bdc3c7);
     min-height: 100vh;
     padding: 20px;
 }
@@ -90,7 +90,7 @@
     max-width: 600px;
     margin: auto;
     text-align: left;
-    background: #fff;
+    background: #ffffff;
     padding: 20px;
     border-radius: 10px;
 }
