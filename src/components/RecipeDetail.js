@@ -4,7 +4,6 @@ import { useParams } from "react-router-dom";
 function RecipeDetail() {
     const { id } = useParams();
     const [recipe, setRecipe] = useState(null);
-
     useEffect(() => {
         const fetchRecipe = async() => {
             const res = await fetch(
@@ -15,35 +14,32 @@ function RecipeDetail() {
         };
         fetchRecipe();
     }, [id]);
-
     if (!recipe) return <p > Loading recipe details... < /p>;
-
     return ( <
         div style = {
-            { textAlign: "center", padding: "20px" } } >
+            { textAlign: "center", padding: "20px" }
+        } >
         <
         h2 > { recipe.strMeal } < /h2> <
         img src = { recipe.strMealThumb }
         alt = { recipe.strMeal }
         width = "300" / >
         <
-        h3 > Ingredients < /h3> <
+        h3 > Ingredients < /h3>  <
         ul > {
             Array.from({ length: 20 }, (_, i) => {
                 const ingredient = recipe[`strIngredient${i + 1}`];
                 const measure = recipe[`strMeasure${i + 1}`];
                 return ingredient ? ( <
-                    li key = { i } > { ingredient } - { measure } <
-                    /li>
+                    li key = { i } > { ingredient } - { measure } < /li>
                 ) : null;
             })
         } <
-        /ul> <
-        h3 > Instructions < /h3> <
+        /ul>  <
+        h3 > Instructions < /h3>  <
         p style = {
-            { maxWidth: "600px", margin: "auto" } } > { recipe.strInstructions } < /p> <
+            { maxWidth: "600px", margin: "auto" } } > { recipe.strInstructions } < /p>  <
         /div>
     );
 }
-
 export default RecipeDetail;
