@@ -1,0 +1,11 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ffdde1, #c2e9fb);
+    /* pink-blue gradient */
+}
+
+.app-container {
+    text-align: center;
+    padding: 20px;
+}
